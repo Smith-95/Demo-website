@@ -1,0 +1,28 @@
+
+*
+{
+    background-color: aqua;
+    color: black;
+}
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+    margin: 0%;
+    max-width: 1200;
+    padding: 20px;
+}
+.RWH{
+    text-align: center;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    color:black;
+}
+h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+}
+h5{
+    font-size: larger;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
